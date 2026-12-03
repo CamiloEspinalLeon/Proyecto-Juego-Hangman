@@ -7,6 +7,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
+import java.nio.file.NoSuchFileException;
 
 /**
  * Lee palabras.txt y elige una palabra al azar.
@@ -49,6 +50,10 @@ public class BancoPalabras {
                 }
                 linea = reader.readLine();
             }
+        } catch (NoSuchFileException e) {
+            throw new IOException("No se encontró el archivo " + ruta.getFileName() + ".", e);
+        } catch (IOException e) {
+            throw new IOException("No se pudo leer el archivo " + ruta.getFileName() + ".", e);
         }
         return palabras;
     }

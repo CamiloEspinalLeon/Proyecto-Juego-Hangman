@@ -1,8 +1,6 @@
-package co.edu.univalle.poe.mvc.controller;
+/**package co.edu.univalle.poe.mvc.controller;
 
 import co.edu.univalle.poe.mvc.model.Estado;
-import co.edu.univalle.poe.mvc.model.Record;
-import co.edu.univalle.poe.mvc.model.RecordJugador;
 import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Label;
@@ -16,11 +14,9 @@ public class RecordController {
     @FXML
     private TextField txtPuntaje;
 
-    private Record record;
+
     private Estado estado;
-    public RecordController(){
-     record = new Record();
-    }
+
 
     @FXML
     public void guardarDatos(){
@@ -28,7 +24,7 @@ public class RecordController {
         //Validar que los datos esten bien diligenciados
 
         //estado = record.saveRecord(txtNombre.getText(),Integer.parseInt(txtPuntaje.getText()));
-        estado = record.saveVariousRecord(txtNombre.getText(),Integer.parseInt(txtPuntaje.getText()));
+
 
         mostrarMensaje(estado, "");
     }
@@ -42,7 +38,7 @@ public class RecordController {
                 alerta.setHeaderText("Datos Guardados");
                 alerta.setContentText("Se han guardado el nombre y puntaje");
                 alerta.showAndWait();
-                limpiarTextField();
+
 
                 break;
             case GUARDADO_ERROR:
@@ -52,7 +48,7 @@ public class RecordController {
                 alerta.setHeaderText("Datos NO Guardados");
                 alerta.setContentText("Se ha presentado una falla al guardar el archivo");
                 alerta.showAndWait();
-                limpiarTextField();
+
                 break;
             case CARGADO_ERROR:
                 break;
@@ -63,32 +59,25 @@ public class RecordController {
                 alerta.setHeaderText("JUGADORES Y PUNTAJE");
                 alerta.setContentText(salida);
                 alerta.showAndWait();
-                limpiarTextField();
+
 
                 break;
         }
     }
-    @FXML
-    public void cargarDatos(){
-        /*RecordJugador recordJugador=record.loadRecord();
-        txtNombre.setText(recordJugador.getNombre());
-        txtPuntaje.setText(Integer.toString(recordJugador.getPuntaje()));*/
-        List<RecordJugador> registros = record.loadVariousRecord();
-        String salida = "Jugador - Puntaje";
-
-        for(RecordJugador recordJugador : registros){
-            salida += "\n" + recordJugador.getNombre()+" - " + recordJugador.getPuntaje();
-
-
-        }
-        mostrarMensaje(Estado.MOSTRAR_REGISTRO, salida);
-    }
-
-
-
-    private void limpiarTextField(){
-        txtNombre.clear();
-        txtPuntaje.clear();
-    }
 
     }
+
+    try {
+        String palabra = bancoPalabras.elegirAlAzar();
+        // aquí inicia la partida con esa palabra
+    } catch (IOException e) {
+        lblMensaje.setText("No se pudo leer el archivo palabras.txt.");
+    }
+
+    try {
+        historialPartidas.agregar(registro);
+    } catch (IOException e) {
+        lblErrorGuardado.setText("No se pudo guardar la partida en historial.txt.");
+    }
+
+**/
