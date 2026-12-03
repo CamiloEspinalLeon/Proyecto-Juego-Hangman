@@ -17,7 +17,7 @@ public class HangmanApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(
-                HangmanApplication.class.getResource("view/hangMan-view.fxml")
+                HangmanApplication.class.getResource("view/hangman-view.fxml")
         );
 
         Parent root = fxmlLoader.load();
