@@ -1,0 +1,2 @@
+Camilo,elefante,Victoria,4
+DIana,palabra,Victoria,0
