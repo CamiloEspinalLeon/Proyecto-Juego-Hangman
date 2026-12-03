@@ -41,8 +41,10 @@ public class BancoPalabras {
 
     public List<String> cargarPalabras() throws IOException {
         List<String> palabras = new ArrayList<>();
+
         try (BufferedReader reader = Files.newBufferedReader(ruta)) {
             String linea = reader.readLine();
+
             while (linea != null) {
                 String palabra = linea.trim().toLowerCase(); // Asegurar que la palabra este en minuscula, incluso si no lo esta en el archivo de texto
                 if (palabra.matches("[a-zñ]+")) {   // ignora líneas vacías o con caracteres raros

@@ -1,0 +1,47 @@
+.titulo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.panel-juego {
+    -fx-background-color: #f4f4f4;
+    -fx-border-color: #bdbdbd;
+    -fx-min-height: 260px;
+}
+
+.subtitulo {
+    -fx-text-fill: #555555;
+}
+
+.instruccion {
+    -fx-font-weight: bold;
+}
+
+.casilla {
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-pref-width: 40px;
+    -fx-pref-height: 40px;
+    -fx-alignment: center;
+    -fx-background-color: white;
+    -fx-border-color: #555555;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.mensaje-error {
+    -fx-text-fill: #b00020;
+}
+
+.resultado {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.resultado.victoria {
+    -fx-text-fill: #1b7f3b;
+}
+
+.resultado.derrota {
+    -fx-text-fill: #b00020;
+}
