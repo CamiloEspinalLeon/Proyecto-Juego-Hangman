@@ -45,3 +45,12 @@
 .resultado.derrota {
     -fx-text-fill: #b00020;
 }
+
+.panel-juego.error {
+    -fx-border-color: #b00020;
+}
+
+.casilla.no-descubierta {
+    -fx-text-fill: #b00020;
+    -fx-border-color: #b00020;
+}
