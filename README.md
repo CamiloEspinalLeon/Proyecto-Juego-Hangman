@@ -119,6 +119,7 @@ El historial se guarda en `historial.txt` dentro del directorio `src/main/java/c
 ## Documentación
 
 El diagrama UML inicial se encuentra en [`docs/uml_inicial.png`](docs/uml_inicial.png).
+
 El diagrama UML final se encuentra en [`docs/uml_final.png`](docs/uml_final.png).
 
 ## Autor
